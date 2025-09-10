@@ -40,10 +40,13 @@ void EmptyLinkFunctionForGeneratedCodeEnemigoMelee() {}
 	};
 #if WITH_METADATA
 	const UE4CodeGen_Private::FMetaDataPairParam Z_Construct_UClass_AEnemigoMelee_Statics::Class_MetaDataParams[] = {
-		{ "Comment", "/**\n * \n */" },
+		{ "BlueprintType", "true" },
+		{ "Comment", "/**\n * Enemigo Melee - Usa el Dwarf \n */" },
 		{ "HideCategories", "Navigation" },
 		{ "IncludePath", "EnemigoMelee.h" },
+		{ "IsBlueprintBase", "true" },
 		{ "ModuleRelativePath", "EnemigoMelee.h" },
+		{ "ToolTip", "Enemigo Melee - Usa el Dwarf" },
 	};
 #endif
 	const FCppClassTypeInfoStatic Z_Construct_UClass_AEnemigoMelee_Statics::StaticCppClassTypeInfo = {
@@ -73,7 +76,7 @@ void EmptyLinkFunctionForGeneratedCodeEnemigoMelee() {}
 		}
 		return OuterClass;
 	}
-	IMPLEMENT_CLASS(AEnemigoMelee, 1448967598);
+	IMPLEMENT_CLASS(AEnemigoMelee, 748201789);
 	template<> ESQUELETAL_PO_API UClass* StaticClass<AEnemigoMelee>()
 	{
 		return AEnemigoMelee::StaticClass();

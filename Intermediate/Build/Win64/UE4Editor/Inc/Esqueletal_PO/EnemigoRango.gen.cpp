@@ -40,10 +40,13 @@ void EmptyLinkFunctionForGeneratedCodeEnemigoRango() {}
 	};
 #if WITH_METADATA
 	const UE4CodeGen_Private::FMetaDataPairParam Z_Construct_UClass_AEnemigoRango_Statics::Class_MetaDataParams[] = {
-		{ "Comment", "/**\n * \n */" },
+		{ "BlueprintType", "true" },
+		{ "Comment", "/**\n * Enemigo de Rango - Usa el Goblin Shaman\n */" },
 		{ "HideCategories", "Navigation" },
 		{ "IncludePath", "EnemigoRango.h" },
+		{ "IsBlueprintBase", "true" },
 		{ "ModuleRelativePath", "EnemigoRango.h" },
+		{ "ToolTip", "Enemigo de Rango - Usa el Goblin Shaman" },
 	};
 #endif
 	const FCppClassTypeInfoStatic Z_Construct_UClass_AEnemigoRango_Statics::StaticCppClassTypeInfo = {
@@ -73,7 +76,7 @@ void EmptyLinkFunctionForGeneratedCodeEnemigoRango() {}
 		}
 		return OuterClass;
 	}
-	IMPLEMENT_CLASS(AEnemigoRango, 864784803);
+	IMPLEMENT_CLASS(AEnemigoRango, 3840848089);
 	template<> ESQUELETAL_PO_API UClass* StaticClass<AEnemigoRango>()
 	{
 		return AEnemigoRango::StaticClass();

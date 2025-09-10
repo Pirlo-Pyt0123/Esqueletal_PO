@@ -40,10 +40,13 @@ void EmptyLinkFunctionForGeneratedCodeEnemigoRapido() {}
 	};
 #if WITH_METADATA
 	const UE4CodeGen_Private::FMetaDataPairParam Z_Construct_UClass_AEnemigoRapido_Statics::Class_MetaDataParams[] = {
-		{ "Comment", "/**\n * \n */" },
+		{ "BlueprintType", "true" },
+		{ "Comment", "/**\n * Enemigo R\xc3\xa1pido - Enemigo \xc3\xa1gil\n */" },
 		{ "HideCategories", "Navigation" },
 		{ "IncludePath", "EnemigoRapido.h" },
+		{ "IsBlueprintBase", "true" },
 		{ "ModuleRelativePath", "EnemigoRapido.h" },
+		{ "ToolTip", "Enemigo R\xc3\xa1pido - Enemigo \xc3\xa1gil" },
 	};
 #endif
 	const FCppClassTypeInfoStatic Z_Construct_UClass_AEnemigoRapido_Statics::StaticCppClassTypeInfo = {
@@ -73,7 +76,7 @@ void EmptyLinkFunctionForGeneratedCodeEnemigoRapido() {}
 		}
 		return OuterClass;
 	}
-	IMPLEMENT_CLASS(AEnemigoRapido, 2471930322);
+	IMPLEMENT_CLASS(AEnemigoRapido, 281568152);
 	template<> ESQUELETAL_PO_API UClass* StaticClass<AEnemigoRapido>()
 	{
 		return AEnemigoRapido::StaticClass();

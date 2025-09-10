@@ -14,8 +14,20 @@ PRAGMA_DISABLE_DEPRECATION_WARNINGS
 #define ESQUELETAL_PO_Enemigo_generated_h
 
 #define Esqueletal_PO_Source_Esqueletal_PO_Enemigo_h_12_SPARSE_DATA
-#define Esqueletal_PO_Source_Esqueletal_PO_Enemigo_h_12_RPC_WRAPPERS
-#define Esqueletal_PO_Source_Esqueletal_PO_Enemigo_h_12_RPC_WRAPPERS_NO_PURE_DECLS
+#define Esqueletal_PO_Source_Esqueletal_PO_Enemigo_h_12_RPC_WRAPPERS \
+ \
+	DECLARE_FUNCTION(execEstaVivo); \
+	DECLARE_FUNCTION(execGetVidaMaxima); \
+	DECLARE_FUNCTION(execGetVidaActual);
+
+
+#define Esqueletal_PO_Source_Esqueletal_PO_Enemigo_h_12_RPC_WRAPPERS_NO_PURE_DECLS \
+ \
+	DECLARE_FUNCTION(execEstaVivo); \
+	DECLARE_FUNCTION(execGetVidaMaxima); \
+	DECLARE_FUNCTION(execGetVidaActual);
+
+
 #define Esqueletal_PO_Source_Esqueletal_PO_Enemigo_h_12_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesAEnemigo(); \
@@ -58,7 +70,13 @@ public: \
 	DEFINE_DEFAULT_CONSTRUCTOR_CALL(AEnemigo)
 
 
-#define Esqueletal_PO_Source_Esqueletal_PO_Enemigo_h_12_PRIVATE_PROPERTY_OFFSET
+#define Esqueletal_PO_Source_Esqueletal_PO_Enemigo_h_12_PRIVATE_PROPERTY_OFFSET \
+	FORCEINLINE static uint32 __PPO__VidaMaxima() { return STRUCT_OFFSET(AEnemigo, VidaMaxima); } \
+	FORCEINLINE static uint32 __PPO__VidaActual() { return STRUCT_OFFSET(AEnemigo, VidaActual); } \
+	FORCEINLINE static uint32 __PPO__Danio() { return STRUCT_OFFSET(AEnemigo, Danio); } \
+	FORCEINLINE static uint32 __PPO__Velocidad() { return STRUCT_OFFSET(AEnemigo, Velocidad); }
+
+
 #define Esqueletal_PO_Source_Esqueletal_PO_Enemigo_h_9_PROLOG
 #define Esqueletal_PO_Source_Esqueletal_PO_Enemigo_h_12_GENERATED_BODY_LEGACY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \

@@ -36,7 +36,7 @@ public: \
 
 #define Esqueletal_PO_Source_Esqueletal_PO_EnemigoMelee_h_15_STANDARD_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
-	NO_API AEnemigoMelee(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
+	NO_API AEnemigoMelee(const FObjectInitializer& ObjectInitializer); \
 	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(AEnemigoMelee) \
 	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, AEnemigoMelee); \
 	DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(AEnemigoMelee); \
@@ -48,8 +48,6 @@ public:
 
 
 #define Esqueletal_PO_Source_Esqueletal_PO_EnemigoMelee_h_15_ENHANCED_CONSTRUCTORS \
-	/** Standard constructor, called after all reflected properties have been initialized */ \
-	NO_API AEnemigoMelee() { }; \
 private: \
 	/** Private move- and copy-constructors, should never be used */ \
 	NO_API AEnemigoMelee(AEnemigoMelee&&); \

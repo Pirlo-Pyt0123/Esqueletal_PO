@@ -21,7 +21,7 @@ void EmptyLinkFunctionForGeneratedCodeEsqueletal_PO_init() {}
 				nullptr,
 				0,
 				PKG_CompiledIn | 0x00000000,
-				0xAF484774,
+				0xDA174362,
 				0xA0874F78,
 				METADATA_PARAMS(nullptr, 0)
 			};

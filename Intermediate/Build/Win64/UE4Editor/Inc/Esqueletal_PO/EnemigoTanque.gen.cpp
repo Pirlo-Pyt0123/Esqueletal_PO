@@ -40,10 +40,13 @@ void EmptyLinkFunctionForGeneratedCodeEnemigoTanque() {}
 	};
 #if WITH_METADATA
 	const UE4CodeGen_Private::FMetaDataPairParam Z_Construct_UClass_AEnemigoTanque_Statics::Class_MetaDataParams[] = {
-		{ "Comment", "/**\n * \n */" },
+		{ "BlueprintType", "true" },
+		{ "Comment", "/**\n * Enemigo Tanque - Enemigo resistente\n */" },
 		{ "HideCategories", "Navigation" },
 		{ "IncludePath", "EnemigoTanque.h" },
+		{ "IsBlueprintBase", "true" },
 		{ "ModuleRelativePath", "EnemigoTanque.h" },
+		{ "ToolTip", "Enemigo Tanque - Enemigo resistente" },
 	};
 #endif
 	const FCppClassTypeInfoStatic Z_Construct_UClass_AEnemigoTanque_Statics::StaticCppClassTypeInfo = {
@@ -73,7 +76,7 @@ void EmptyLinkFunctionForGeneratedCodeEnemigoTanque() {}
 		}
 		return OuterClass;
 	}
-	IMPLEMENT_CLASS(AEnemigoTanque, 1493276147);
+	IMPLEMENT_CLASS(AEnemigoTanque, 4230237311);
 	template<> ESQUELETAL_PO_API UClass* StaticClass<AEnemigoTanque>()
 	{
 		return AEnemigoTanque::StaticClass();

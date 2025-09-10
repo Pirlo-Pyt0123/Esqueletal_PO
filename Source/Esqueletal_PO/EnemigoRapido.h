@@ -7,11 +7,17 @@
 #include "EnemigoRapido.generated.h"
 
 /**
- * 
+ * Enemigo Rápido - Enemigo ágil
  */
-UCLASS()
+UCLASS(BlueprintType, Blueprintable)
 class ESQUELETAL_PO_API AEnemigoRapido : public AEnemigo
 {
 	GENERATED_BODY()
-	
+
+public:
+	AEnemigoRapido();
+
+	// Funciones específicas del rápido
+	virtual void Atacar() override;
+	virtual void Mover() override;
 };

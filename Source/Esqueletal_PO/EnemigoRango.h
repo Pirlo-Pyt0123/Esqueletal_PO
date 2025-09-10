@@ -7,11 +7,17 @@
 #include "EnemigoRango.generated.h"
 
 /**
- * 
+ * Enemigo de Rango - Usa el Goblin Shaman
  */
-UCLASS()
+UCLASS(BlueprintType, Blueprintable)
 class ESQUELETAL_PO_API AEnemigoRango : public AEnemigo
 {
 	GENERATED_BODY()
-	
+
+public:
+	AEnemigoRango();
+
+	// Funciones específicas del rango
+	virtual void Atacar() override;
+	virtual void Mover() override;
 };

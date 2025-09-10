@@ -7,11 +7,17 @@
 #include "EnemigoTanque.generated.h"
 
 /**
- * 
+ * Enemigo Tanque - Enemigo resistente
  */
-UCLASS()
+UCLASS(BlueprintType, Blueprintable)
 class ESQUELETAL_PO_API AEnemigoTanque : public AEnemigo
 {
 	GENERATED_BODY()
-	
+
+public:
+	AEnemigoTanque();
+
+	// Funciones específicas del tanque
+	virtual void Atacar() override;
+	virtual void Mover() override;
 };
