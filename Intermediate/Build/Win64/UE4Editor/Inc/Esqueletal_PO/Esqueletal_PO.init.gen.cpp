@@ -21,8 +21,8 @@ void EmptyLinkFunctionForGeneratedCodeEsqueletal_PO_init() {}
 				nullptr,
 				0,
 				PKG_CompiledIn | 0x00000000,
-				0x3CEA959A,
-				0xF9F0B3C4,
+				0xAF484774,
+				0xA0874F78,
 				METADATA_PARAMS(nullptr, 0)
 			};
 			UE4CodeGen_Private::ConstructUPackage(ReturnPackage, PackageParams);

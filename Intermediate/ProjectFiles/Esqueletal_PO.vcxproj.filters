@@ -3,7 +3,7 @@
   <ItemGroup>
     <None Include="..\..\Esqueletal_PO.uproject" />
     <Filter Include="Source">
-      <UniqueIdentifier>{B2FF7C5B-BDD3-4400-8153-BD645CBADE55}</UniqueIdentifier>
+      <UniqueIdentifier>{18F468A3-CA1F-4B2F-900A-E4FCB2269E67}</UniqueIdentifier>
     </Filter>
     <None Include="..\..\Source\Esqueletal_PO.Target.cs">
       <Filter>Source</Filter>
@@ -11,8 +11,11 @@
     <None Include="..\..\Source\Esqueletal_POEditor.Target.cs">
       <Filter>Source</Filter>
     </None>
+    <None Include="..\..\.gitattributes" />
+    <None Include="..\..\.gitignore" />
+    <None Include="..\..\README.md" />
     <Filter Include="Config">
-      <UniqueIdentifier>{FF921A27-4323-4371-8746-135F46F81D41}</UniqueIdentifier>
+      <UniqueIdentifier>{E9EE2DB2-41CE-46DB-939A-8EBF5903D5CF}</UniqueIdentifier>
     </Filter>
     <None Include="..\..\Config\DefaultEditor.ini">
       <Filter>Config</Filter>
@@ -30,8 +33,38 @@
       <Filter>Config</Filter>
     </None>
     <Filter Include="Source\Esqueletal_PO">
-      <UniqueIdentifier>{2F6EC4F6-0F1A-4CCC-B42A-D3346B84AD50}</UniqueIdentifier>
+      <UniqueIdentifier>{D599EC33-F32A-4D33-B4BA-9F6A1759E500}</UniqueIdentifier>
     </Filter>
+    <ClCompile Include="..\..\Source\Esqueletal_PO\Enemigo.cpp">
+      <Filter>Source\Esqueletal_PO</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Esqueletal_PO\Enemigo.h">
+      <Filter>Source\Esqueletal_PO</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Esqueletal_PO\EnemigoMelee.cpp">
+      <Filter>Source\Esqueletal_PO</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Esqueletal_PO\EnemigoMelee.h">
+      <Filter>Source\Esqueletal_PO</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Esqueletal_PO\EnemigoRango.cpp">
+      <Filter>Source\Esqueletal_PO</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Esqueletal_PO\EnemigoRango.h">
+      <Filter>Source\Esqueletal_PO</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Esqueletal_PO\EnemigoRapido.cpp">
+      <Filter>Source\Esqueletal_PO</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Esqueletal_PO\EnemigoRapido.h">
+      <Filter>Source\Esqueletal_PO</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Esqueletal_PO\EnemigoTanque.cpp">
+      <Filter>Source\Esqueletal_PO</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Esqueletal_PO\EnemigoTanque.h">
+      <Filter>Source\Esqueletal_PO</Filter>
+    </ClInclude>
     <None Include="..\..\Source\Esqueletal_PO\Esqueletal_PO.Build.cs">
       <Filter>Source\Esqueletal_PO</Filter>
     </None>
