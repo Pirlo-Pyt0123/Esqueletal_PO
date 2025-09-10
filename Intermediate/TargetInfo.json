@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "Esqueletal_PO",
+			"Path": "D:\\Game\\Esqueletal_PO\\Source\\Esqueletal_PO.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "Esqueletal_POEditor",
+			"Path": "D:\\Game\\Esqueletal_PO\\Source\\Esqueletal_POEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

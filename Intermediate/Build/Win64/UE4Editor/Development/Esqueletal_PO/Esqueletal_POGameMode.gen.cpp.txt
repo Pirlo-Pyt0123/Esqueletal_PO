@@ -1,0 +1,9 @@
+D:\Game\Esqueletal_PO\Intermediate\Build\Win64\UE4Editor\Development\Esqueletal_PO\Definitions.Esqueletal_PO.h
+D:\juegazo\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/GeneratedCppIncludes.h
+D:\juegazo\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/MetaData.h
+D:\Game\Esqueletal_PO\Source\Esqueletal_PO/Esqueletal_POGameMode.h
+D:\juegazo\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/GameModeBase.h
+D:\juegazo\UE_4.27\Engine\Source\Runtime\Engine\Classes\Engine/ServerStatReplicator.h
+D:\juegazo\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\ServerStatReplicator.generated.h
+D:\juegazo\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\GameModeBase.generated.h
+D:\Game\Esqueletal_PO\Intermediate\Build\Win64\UE4Editor\Inc\Esqueletal_PO\Esqueletal_POGameMode.generated.h

@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"D:\\Game\\Esqueletal_PO\\Source\\Esqueletal_PO\\Esqueletal_PO.Build.cs",
+		"D:\\Game\\Esqueletal_PO\\Source\\Esqueletal_PO.Target.cs",
+		"D:\\Game\\Esqueletal_PO\\Source\\Esqueletal_POEditor.Target.cs"
+	],
+	"EngineVersion": "4.27.2"
+}
